@@ -1,0 +1,526 @@
+/* Genel Sıfırlama ve Sayfa Zemini */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f7efe2; /* Görsellerdeki sıcak krem arka plan */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #2b2118;
+    line-height: 1.5;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Üst Başlık ve Logo Kutusu */
+.site-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.logo-box {
+    display: inline-block;
+    background-color: #ffc86b; /* Turuncu-sarı başlık kutusu */
+    padding: 14px 45px;
+    margin-bottom: 18px;
+    border-radius: 2px;
+}
+
+.logo-box h1 {
+    color: #5b50d6; /* Mor-mavi başlık yazısı */
+    font-size: 24px;
+    font-weight: 500;
+}
+
+/* Navigasyon Menüsü */
+.navbar {
+    background-color: #dcdcdc;
+    border: 2px solid #5b9bd5;
+    padding: 10px 15px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.navbar a {
+    background-color: #3600d1; /* Koyu mavi/mor butonlar */
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    flex: 1;
+    text-align: center;
+    min-width: 110px;
+    transition: background-color 0.2s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #22008a;
+}
+
+/* ================= ANA SAYFA STİLLERİ ================= */
+.hero-home {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.hero-img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    border-radius: 3px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.hero-home h2 {
+    font-size: 26px;
+    font-weight: 400;
+    color: #5a3821;
+    margin-bottom: 8px;
+}
+
+.hero-home .subtitle {
+    color: #7d624d;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #d8cbb8;
+    max-width: 550px;
+    margin: 12px auto;
+}
+
+.hero-home .tagline {
+    color: #5a3821;
+    font-size: 15px;
+}
+
+.featured-section {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.section-title {
+    font-size: 20px;
+    font-weight: 400;
+    color: #5a3821;
+    margin-bottom: 20px;
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.featured-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.brown-btn {
+    display: block;
+    width: 100%;
+    background-color: #794c2e;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 15px 10px;
+    font-size: 15px;
+    margin-bottom: 20px;
+    transition: background-color 0.2s ease;
+}
+
+.brown-btn:hover {
+    background-color: #5c371f;
+}
+
+.featured-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 2px;
+}
+
+/* ================= MENÜMÜZ SAYFASI STİLLERİ ================= */
+.menu-banner {
+    background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.45)),
+                url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80') center/cover no-repeat;
+    height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 30px;
+    margin-bottom: 25px;
+    color: #ffffff;
+}
+
+.banner-overlay {
+    max-width: 420px;
+    text-align: left;
+}
+
+.banner-overlay h2 {
+    font-size: 28px;
+    margin-bottom: 8px;
+    border-bottom: 1px solid rgba(255,255,255,0.6);
+    padding-bottom: 5px;
+}
+
+.banner-overlay p {
+    font-style: italic;
+    font-size: 14px;
+}
+
+.menu-categories-preview {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 25px;
+}
+
+.cat-box {
+    text-decoration: none;
+    color: #2b2118;
+    text-align: center;
+    width: 170px;
+}
+
+.cat-box img {
+    width: 100%;
+    height: 135px;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.cat-box span {
+    font-style: italic;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.menu-quote {
+    text-align: center;
+    font-style: italic;
+    font-weight: 600;
+    margin: 25px 0 35px;
+    font-size: 16px;
+}
+
+.menu-group {
+    margin-bottom: 40px;
+}
+
+.menu-group-title {
+    text-align: center;
+    font-style: italic;
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.menu-items-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.menu-item img {
+    width: 100%;
+    height: 115px;
+    object-fit: cover;
+    margin-bottom: 8px;
+}
+
+.menu-item h4 {
+    font-style: italic;
+    font-size: 14px;
+    margin-bottom: 4px;
+}
+
+.menu-item .price {
+    font-style: italic;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ================= HAKKIMIZDA & İLETİŞİM STİLLERİ ================= */
+.about-page {
+    padding: 10px 15px;
+}
+
+.about-title {
+    font-size: 36px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: #1f1a17;
+}
+
+.about-text {
+    max-width: 520px;
+    font-size: 16px;
+    margin-bottom: 45px;
+    line-height: 1.6;
+}
+
+.contact-info {
+    margin-bottom: 45px;
+}
+
+.contact-info h3 {
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 12px;
+}
+
+.contact-info p {
+    margin-bottom: 6px;
+    font-size: 15px;
+}
+
+.bottom-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.hours-box {
+    margin-bottom: 30px;
+}
+
+.hours-box h4,
+.form-box h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.small-note {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.form-box form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 320px;
+}
+
+.form-box label {
+    display: flex;
+    flex-direction: column;
+    font-size: 14px;
+    gap: 4px;
+}
+
+.form-box input,
+.form-box textarea {
+    padding: 7px 10px;
+    border: 1px solid #bcaaa4;
+    background-color: #fffdf9;
+    border-radius: 3px;
+    font-family: inherit;
+}
+
+.submit-btn {
+    background-color: #794c2e;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    cursor: pointer;
+    font-size: 14px;
+    border-radius: 3px;
+    margin-top: 5px;
+}
+
+.submit-btn:hover {
+    background-color: #5c371f;
+}
+
+/* ================= GALERİ SAYFASI STİLLERİ ================= */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    border-radius: 2px;
+}
+
+/* Mobil Uyumluluk */
+@media (max-width: 768px) {
+    .featured-grid,
+    .menu-items-grid,
+    .bottom-columns,
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-categories-preview {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* ================= RENKLER (nostaljik ve canlı) ================= */
+/* bordo #8e2f2f, hardal #e9a93a, petrol yeşili #1f6f6b, krem #fff8ea */
+body {
+    background: linear-gradient(180deg, #fbe3bd 0%, #fff3dc 45%, #f6d9c4 100%) fixed;
+}
+
+.container {
+    background-color: #fff8ea;
+    box-shadow: 0 0 25px rgba(94, 45, 20, 0.18);
+}
+
+.logo-box {
+    background-color: #8e2f2f;
+    border: 4px double #e9a93a;
+}
+
+.logo-box h1 { color: #ffe4a8; }
+
+.navbar {
+    background-color: #1f6f6b;
+    border-color: #e9a93a;
+}
+
+.navbar a { background-color: #e9a93a; color: #3b1d12; }
+
+.navbar a:hover,
+.navbar a.active { background-color: #8e2f2f; color: #ffffff; }
+
+.hero-home h2,
+.section-title,
+.about-title,
+.menu-group-title,
+.menu-quote { color: #8e2f2f; }
+
+.hero-home .subtitle,
+.hero-home .tagline,
+.contact-info h3,
+.hours-box h4,
+.form-box h4,
+.cat-box span { color: #1f6f6b; }
+
+.divider { border-top: 3px double #e9a93a; }
+
+.menu-item .price { color: #b4501e; }
+
+.featured-card:nth-child(1) .brown-btn { background-color: #8e2f2f; }
+.featured-card:nth-child(2) .brown-btn { background-color: #b4501e; }
+.featured-card:nth-child(3) .brown-btn { background-color: #1f6f6b; }
+.featured-card .brown-btn:hover { filter: brightness(0.85); }
+
+.menu-item,
+.contact-info,
+.hours-box,
+.form-box {
+    background-color: #fdebc8;
+    border: 2px solid #e9a93a;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.submit-btn { background-color: #8e2f2f; }
+.submit-btn:hover { background-color: #1f6f6b; }
+
+/* ================= FOTOĞRAFLAR: aynı çerçeve, canlı renkler ================= */
+.hero-img,
+.featured-card img,
+.cat-box img,
+.menu-item img,
+.gallery-item img {
+    border: 5px solid #ffffff;
+    border-radius: 4px;
+    box-shadow: 0 4px 10px rgba(94, 45, 20, 0.25);
+}
+
+.hero-img:hover,
+.featured-card img:hover,
+.cat-box img:hover,
+.menu-item img:hover,
+
+.featured-card > a:not(.brown-btn) { display: block; width: 100%; }
+
+/* ================= KAYDIRMA BOŞLUKLARI DÜZELTMESİ ================= */
+html {
+    background-color: #fbe3bd;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #fbe3bd 0%, #fff3dc 45%, #f6d9c4 100%);
+}
+
+img, input, textarea { max-width: 100%; }
+input, textarea { width: 100%; min-width: 0; }
+.bottom-columns > div { min-width: 0; }
+.contact-info p { overflow-wrap: anywhere; }
+
+@media (max-width: 768px) {
+    .container { padding: 12px; }
+    .about-page { padding: 10px 0; }
+    .menu-banner { padding: 16px; }
+}
+
+/* kısa sayfalarda krem alan ekranın altına kadar insin */
+.container { min-height: 100vh; }
+
+.gallery-item a { display: block; }
+
+/* yukarı/aşağı sona gelince sayfa esneyip boşluk göstermesin */
+html { overscroll-behavior-y: none; }
+.container { padding-top: 12px; }
+
+
+/* fotoğrafın üzerindeki kafe tabelası */
+.gallery-item { position: relative; }
+.tabela {
+    position: absolute;
+    left: 50%;
+    bottom: 16px;
+    transform: translateX(-50%);
+    white-space: nowrap;
+    background-color: #8e2f2f;
+    color: #ffe4a8;
+    border: 3px double #e9a93a;
+    padding: 6px 18px;
+    font-family: Georgia, serif;
+    font-size: 17px;
+}
+
+/* üstte, sağda ve solda boşluk görünmesin: her yer aynı renk */
+html { background: #fff8ea; overflow-x: hidden; overscroll-behavior: none; }
+body { background: #fff8ea; }
+.container { box-shadow: none; padding-top: 0; }
+
+/* ana sayfadaki büyük fotoğraf sabit dursun, yana sürüklenmesin */
+.hero-img {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    -webkit-user-drag: none;
+    user-select: none;
+    pointer-events: none;
+    touch-action: pan-y;
+}

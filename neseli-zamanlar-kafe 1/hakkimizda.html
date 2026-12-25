@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neşeli Zamanlar Kafe - Hakkımızda ve İletişim</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <header class="site-header">
+        <div class="logo-box">
+            <h1>Neşeli Zamanlar Kafe</h1>
+        </div>
+        <nav class="navbar">
+            <a href="index.html">ANA SAYFA</a>
+            <a href="menu.html">MENÜMÜZ</a>
+            <a href="hakkimizda.html" class="active">HAKKIMIZDA</a>
+            <a href="galeri.html">GALERİ</a>
+            <a href="hakkimizda.html#iletisim">İLETİŞİM</a>
+        </nav>
+    </header>
+
+        <main class="about-page">
+            <section class="about-section">
+                <h2 class="about-title">HAKKIMIZDA</h2>
+                <p class="about-text">
+                    Neşeli Zamanlar Kafemiz 1972'den beri hizmet vermektedir. Sıcak, eşsiz ve unutulmaz anılar sunuyoruz. 
+                    Neşeli Zamanlar Kafe olarak geleneksel kahve kültürünü ve sevilen tatları modern dokunuşlarla bir araya getiriyoruz.
+                </p>
+            </section>
+
+            <section id="iletisim" class="contact-info">
+                <h3>İLETİŞİM</h3>
+                <p><strong>ADRES:</strong> İstiklal Caddesi No: 72, Beyoğlu / İstanbul</p>
+                <p><strong>TELEFON:</strong> 0212 555 19 72</p>
+                <p><strong>E-POSTA:</strong> info@neselizamankafe.com</p>
+            </section>
+
+            <section class="bottom-columns">
+                <div class="col-left">
+                    <div class="hours-box">
+                        <h4>ÇALIŞMA SAATLERİMİZ:</h4>
+                        <p>HAFTA İÇİ: 09:00 - 22:00</p>
+                        <p>HAFTA SONU: 10:00 - 23:00</p>
+                    </div>
+
+                    <div class="form-box">
+                        <h4>İstek ve Dilek Kutusu:</h4>
+                        <p class="small-note">Öneri ve şikayetlerinizi bize buradan bildirebilirsiniz.</p>
+                        <form action="#" method="post">
+                            <label>Ad: <input type="text" name="ad" placeholder="Adınız"></label>
+                            <label>Soyad: <input type="text" name="soyad" placeholder="Soyadınız"></label>
+                            <label>Konu: <textarea name="konu" rows="3" placeholder="Mesajınız..."></textarea></label>
+                            <button type="submit" class="submit-btn">Gönder</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-right">
+                    <div class="form-box">
+                        <h4>REZERVASYON:</h4>
+                        <form action="#" method="post">
+                            <label>AD: <input type="text" name="rez_ad" placeholder="Adınız"></label>
+                            <label>SOYAD: <input type="text" name="rez_soyad" placeholder="Soyadınız"></label>
+                            <label>TARİH: <input type="date" name="rez_tarih"></label>
+                            <label>TELEFON: <input type="tel" name="rez_tel" placeholder="05XX XXX XX XX"></label>
+                            <button type="submit" class="submit-btn">Rezervasyon Yap</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
